@@ -88,7 +88,7 @@
       "kind": "DIARY",
       "from": "Repair coordinator · Current review",
       "unlock": 5,
-      "body": "Repair authority has been requested. Two calendar days later the repairer still has no response.\n\nThe original module’s reference timeline places these events on Day 6 and Day 8. Your game day may differ because of earlier choices.\n\nParts: boot floor section requires a supplier update. A two-day lead-time concern is under investigation.\n\nThe repairer needs a named decision maker, a clear authority position and a review date. Waiting another week adds seven simulated hire days.",
+      "body": "Repair authority has been requested. Two calendar days later the repairer still has no response.\n\nThe repairer needs authority today to keep the next workshop slot.\n\nParts: boot floor section requires a supplier update. A two-day lead-time concern is under investigation.\n\nThe repairer needs a named decision maker, a clear authority position and a review date. Waiting another week adds seven simulated hire days.",
       "variants": [
         {
           "flag": "repairs",
@@ -115,7 +115,7 @@
       "variants": [
         {
           "flag": "finance",
-          "body": "A proportionate secure enquiry obtained relevant account information, savings access, available credit, income and essential commitments for the material period.\n\nScenario finding: when the full circumstances are considered, Alex is not relying successfully on impecuniosity. This is a stipulated fact for this fictional exercise; it is not a formula based on a single balance.\n\nProceed to assess comparable basic hire rate evidence alongside the other issues."
+          "body": "At hire inception Alex had £420 in the current account and £6,300 in instant-access savings. Essential commitments of £1,900 were due before payday. Alex confirms no other earmarked expenses. The representative maintains the affordability assertion but has given no explanation for the available savings. Compare the actual rental terms including any deposit."
         }
       ]
     },
@@ -125,7 +125,7 @@
       "kind": "RATE PACK",
       "from": "Independent rental evidence · Fictional suppliers",
       "unlock": 7,
-      "body": "REPORT 1 — £58/day\nManual; collected nine months after the accident; 14-day rental; no proof of relevant-date availability. Weak comparator.\n\nREPORT 2 — £89/day\nAutomatic, equivalent class, mainstream supplier, contemporaneous local availability; relevant hire duration. Excess and waiver terms need comparison with Report 3.\n\nREPORT 3 — £110/day\nAutomatic, equivalent class, relevant dates and duration, local availability, unlimited mileage and zero excess. Consider the extra cover and whether it is reasonably required.\n\nREPORT 4 — £145/day\nPremium supplier; airport collection. Evidence does not establish practical local availability or collection feasibility.\n\nAll figures are fictional, treated consistently as inclusive daily figures. Reports 2 and 3 are useful evidence; neither is automatically the recoverable rate. Compare class, date, place, duration, availability, excess, mileage and additional products.",
+      "body": "REPORT 1 — £58/day\nManual; collected nine months after the accident; 14-day rental; no proof of relevant-date availability. Supplier cannot confirm historic stock.\n\nREPORT 2 — £89/day\nAutomatic, equivalent class, mainstream supplier, contemporaneous local availability; relevant hire duration. £750 excess. Optional waiver £21 per day. Mileage allowance 100 miles per day.\n\nREPORT 3 — £110/day\nAutomatic, equivalent class, relevant dates and duration, local availability, unlimited mileage and zero excess. Waiver included. No separate delivery fee.\n\nREPORT 4 — £145/day\nPremium supplier; airport collection. Evidence does not establish practical local availability or collection feasibility.\n\nAll figures are fictional, treated consistently as inclusive daily figures.",
       "variants": []
     },
     {
@@ -143,13 +143,8 @@
       "kind": "BRIEF",
       "from": "Your technical colleague",
       "unlock": 8,
-      "body": "The file contains unresolved gaps. Avoid a blanket refusal or an unsupported percentage reduction.\n\nNeed and type: assess the claimant statement and vehicle requirements.\nPeriod and repair delay: investigate logs and causation before rejecting days.\nRate: challenge with comparable evidence.\nImpecuniosity: do not treat an incomplete enquiry as a concluded finding.\nExtras: investigate terms, necessity and duplication.\nIntervention: investigate adequacy, receipt and response.\n\nThe allocation exercise uses a technical review of the complete evidence pack. Your coaching report also retains what you actually did.",
-      "variants": [
-        {
-          "flag": "finance",
-          "body": "The financial review supports the scenario assumption that impecuniosity is not established.\n\nThe claimant statement supports need and the described vehicle characteristics support a reasonable replacement type. Accept those in principle, subject to the recorded facts.\n\nChallenge the claimed credit rate using comparable BHR evidence. Investigate the period, repair delay, additional charges and the significance of any intervention before quantifying an offer.\n\nAn adequately documented offer is relevant evidence, not an automatic defence."
-        }
-      ]
+      "body": "Northway requests a response within five working days. The repairer has supplied completion and collection dates but no explanation for the parts gap. No separate waiver receipt is attached. Review your financial enquiry and the offer response before setting a position.",
+      "variants": []
     }
   ],
   "stages": [
@@ -464,7 +459,7 @@
       "title": "An estimate is not a timeline.",
       "prompt": "Repairs are estimated at £11,800 against a value of £18,500, taking 18 working days. Select every enquiry that helps establish the repair and hire period.",
       "type": "multi",
-      "days": 3,
+      "days": 5,
       "xp": 35,
       "docs": [
         "engineer",
@@ -512,7 +507,7 @@
       "title": "Authority requested. Still no response.",
       "prompt": "The repairer has waited two days for authority. There is also a parts lead-time concern. What do you do at this review?",
       "type": "choice",
-      "days": 2,
+      "days": 0,
       "xp": 40,
       "docs": [
         "repair"
@@ -662,7 +657,7 @@
       "id": "bhr",
       "phase": "Basic hire rate",
       "title": "Useful evidence beats the lowest number.",
-      "prompt": "Select the two reports that offer useful comparable evidence. Read the terms; do not simply choose a price. Time advances to the confirmed end of hire after this review.",
+      "prompt": "Open the rate pack. Select the two reports you would rely on in negotiation. Consider the dates, location and cost of reducing the excess.",
       "type": "multi",
       "days": 17,
       "xp": 50,
@@ -673,19 +668,19 @@
       "options": [
         {
           "id": "r1",
-          "label": "Report 1 · £58/day · manual, nine months later, availability unproven."
+          "label": "Report 1 · £58/day · Town Rentals"
         },
         {
           "id": "r2",
-          "label": "Report 2 · £89/day · equivalent automatic, contemporaneous local evidence."
+          "label": "Report 2 · £89/day · City Drive"
         },
         {
           "id": "r3",
-          "label": "Report 3 · £110/day · equivalent automatic, relevant period, zero excess."
+          "label": "Report 3 · £110/day · County Cars"
         },
         {
           "id": "r4",
-          "label": "Report 4 · £145/day · premium airport supplier, practical availability unproven."
+          "label": "Report 4 · £145/day · Terminal Executive"
         }
       ],
       "correct": [
@@ -705,7 +700,10 @@
       "xp": 45,
       "docs": [
         "invoice",
-        "negotiation"
+        "negotiation",
+        "finance-result",
+        "offer-response",
+        "rates"
       ],
       "issues": [
         {
@@ -731,7 +729,8 @@
         {
           "id": "finance",
           "label": "Impecuniosity assertion",
-          "answer": "Investigate"
+          "answer": "Investigate",
+          "ifFlag": "finance"
         },
         {
           "id": "extras",
@@ -749,7 +748,7 @@
           "answer": "Investigate"
         }
       ],
-      "feedback": "Accept evidenced need and reasonable vehicle characteristics in principle. Challenge the credit rate with comparable evidence. Investigate period, extras, delay and the offer’s effect. Reassess the financial assertion against the full review: the scenario assumes it is not established, but missing enquiries on your route must be repaired."
+      "feedback": "Accept supported mobility and vehicle type. Compare the credit rate with local alternatives. Challenge the affordability assertion only where the full financial review supports that position. Otherwise obtain the missing evidence. Check dates, extras and the response to intervention separately."
     },
     {
       "id": "note",
@@ -846,10 +845,6 @@
     "How would you explain the proposed next step to Alex?"
   ],
   "sources": [
-    {
-      "title": "Original module: Gamify Claims Learning",
-      "url": "chatgpt-conversation://6abbff62-79cc-83eb-b4c8-1e95268b917c"
-    },
     {
       "title": "CPR Practice Direction 16, paragraph 6.3",
       "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part16/pd_part16"
