@@ -53,7 +53,7 @@ function bind(){document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()
  if($('#commit'))$('#commit').onclick=()=>{try{const t=scenario.stages[state.index];submit(t.type==='note'?draft:t.type==='allocation'?allocation:selected);}catch(e){error=e.message;render();}};
  if($('#continue'))$('#continue').onclick=()=>{feedback=null;if(state.complete)view='report';save();render();$('#main').scrollIntoView({block:'start'});};
  if($('#back-evidence'))$('#back-evidence').onclick=()=>{doc=null;render();};
- ['restart','replay','mobile-restart'].forEach(id=>{if($('#'+id))$('#'+id).onclick=()=>confirmReset();});
+ ['restart','replay','mobile-restart'].forEach(id=>{if($('#'+id))$('#'+id).onclick=()=>reset();});
  if($('#download-report'))$('#download-report').onclick=()=>download('credit-hire-coaching-report.md',reportText(),'text/markdown');
  if($('#print-report'))$('#print-report').onclick=()=>{document.querySelectorAll('details').forEach(d=>d.open=true);window.print();};
  if($('#export-config'))$('#export-config').onclick=()=>{try{download('credit-hire-scenario.json',JSON.stringify(readEditor(),null,2),'application/json');}catch(e){authorError(e);}};
